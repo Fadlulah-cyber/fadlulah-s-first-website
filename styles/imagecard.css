@@ -1,0 +1,47 @@
+.image-card-picture{
+    position: relative;
+}
+.imagecard{
+        display: flex;
+        flex-direction: row;
+        position: absolute;
+        opacity: 0;
+        transition: opacity 0.15s;
+        pointer-events: none;
+    }
+    .channel-picture:hover .imagecard{
+        opacity: 1;
+    }
+    .card{
+        display: flex;
+        position: absolute;
+        width: 200px;
+        height: 50px;
+        box-shadow: 2px 2px 5px 5px rgba(0, 0, 0, 0.15);
+        padding-top: 8px;
+        padding-bottom: 12px;
+        padding-right: 5px;
+        padding-left: 8px;
+        border-radius: 5px;
+        z-index: 100;
+        background-color: white;
+    }
+    
+    .card-image{
+        height: 50px;
+        width: 50px;
+        border-radius: 25px;
+    }
+    .card-info{
+        font-family: arial;
+        font-size: 12px;
+        margin-top: 10px;
+        margin-left: 8px;
+    }
+    .card-name{
+        font-size: 14px;
+        font-weight: bold;
+    }
+    .card-subs{
+        color: rgb(95, 95, 95);
+    }
